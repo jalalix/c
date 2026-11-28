@@ -2,7 +2,7 @@
  * JalaliX - Jalali (Persian / Shamsi) calendar library
  * Pure C99, standard library only.
  *
- * Copyright (c) Hossein Maklavani
+ * Copyright (c) 2026 Hossein Maklavani
  * MIT License
  */
 
